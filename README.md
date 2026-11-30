@@ -379,3 +379,11 @@ Edit `~/.codex/auth.json`
 - 📊 [sst/models.dev](https://github.com/sst/models.dev) - AI model database providing model pricing data
 - 🇨🇳 [AtomGit](https://atomgit.com/bestruirui/octopus) - China-based code hosting
 - 💬 [Linux.do](https://linux.do/)
+
+
+## 🤝 Contributing
+Issues and PRs are welcome. Search existing issues before opening a new one.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
+See [LICENSE](LICENSE) for details.
