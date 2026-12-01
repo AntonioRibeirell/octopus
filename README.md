@@ -387,3 +387,19 @@ Issues and PRs are welcome. Search existing issues before opening a new one.
 ![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 [MIT](https://opensource.org/licenses/MIT)
 See [LICENSE](LICENSE) for details.
+
+
+## Environment Variables
+
+| Variable | Required | Default | Description |
+|----------|----------|---------|-------------|
+| `octopus_PORT` | No | `8080` | HTTP listen port |
+| `octopus_DATABASE_URL` | **Yes** | — | JDBC connection string |
+| `octopus_DATABASE_AntonioRibeirellNAME` | No | `postgres` | DB username |
+| `octopus_DATABASE_PASSWORD` | **Yes** | — | DB password |
+| `octopus_REDIS_URL` | No | — | Redis URL (enables caching) |
+| `octopus_JWT_SECRET` | **Yes** | — | Signing key for JWT |
+| `octopus_LOG_LEVEL` | No | `INFO` | `DEBUG`, `INFO`, `WARN`, `ERROR` |
+| `octopus_FEATURE_*` | No | varies | Enable/disable individual features |
+
+Tip: Use a `.env` file locally — it's gitignored automatically.
